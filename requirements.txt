@@ -1,0 +1,7 @@
+# Зависимости для Telegram бота
+psycopg2-binary==2.9.7
+requests==2.31.0
+python-dotenv==1.0.0
+
+# Дополнительные зависимости для продакшена
+schedule==1.2.0
